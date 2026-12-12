@@ -1,0 +1,11 @@
+=== B2B Lead Cleaning Executive Summary ===
+Raw Leads Processed : 10
+Valid Clean Leads   : 5
+Invalid/Dup Removed : 5
+Total Pipeline Value: 21600.00
+Average Deal Value  : 4320.00
+Pipeline by Region  :
+  - USA: 9600.00
+  - UAE: 6000.00
+  - UK: 3200.00
+  - NEW ZEALAND: 2800.00 

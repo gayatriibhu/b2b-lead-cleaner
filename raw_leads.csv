@@ -1,0 +1,11 @@
+lead_id,client_name,email,region,deal_amount
+101,Apex Tech,contact@apextech.com,USA,4500
+102,BlueWave Ltd,info@bluewave.co.uk,uk,3200
+103,Apex Tech,contact@apextech.com,USA,4500
+104,Nova Solutions,,USA,invalid
+105,Summit Corp,sales@summit.ae,UAE,6000
+106,GreenField Inc,hello@greenfield.nz,New Zealand,2800
+107,,empty@row.com,,1500
+108,BlueWave Ltd,info@bluewave.co.uk,UK,3200
+109,Orbit Systems,team@orbitsys.com,usa,5100
+110,Zenith Retail,ops@zenith.th,Thailand, 
